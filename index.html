@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mechanik 3 – Aufgabensammlung</title>
+<meta name="claude:search" content="Aufgabensammlung zur Klausurvorbereitung in Mechanik III (Dynamik) mit 40 Übungsaufgaben in elf Themenblöcken plus Moodle-Quiz 14 mit Abbildungen. Jede Aufgabe hat eine aufklappbare ausführliche Lösung mit gesetzten Formeln. Grünes Kopfband, Themen-Navigation und eine Formel-Kurzübersicht am Ende; ähnlich einem Übungsskript.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1714);--ink:light-dark(#14201c,#e6efe9);--mute:light-dark(#55635d,#9fb1a8);--band:#00463c;--lime:#e6f5c8;--acc:#ff6f59;--line:light-dark(#dfe6e2,#24332d);--sol:light-dark(#f3f8ee,#13211c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--band);color:#fff;padding:56px 16px 40px}
+header .w,main,nav .w{max-width:880px;margin:0 auto}
+h1{font:700 clamp(32px,6vw,50px)/1.05 "Inter Tight",sans-serif;margin:0 0 14px}
+header p{color:var(--lime);margin:0;max-width:62ch}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:26px}
+.stats b{display:block;font:700 34px/1 "Inter Tight",sans-serif;color:#fff}.stats span{color:var(--lime);font-size:14px}
+nav{background:var(--band);border-top:1px solid #1d6457}
+nav .w{display:flex;gap:6px;overflow-x:auto;padding:10px 16px;align-items:center}
+nav a{flex:none;color:var(--lime);text-decoration:none;padding:8px 12px;border-radius:8px;font-size:14px}
+nav a:hover,nav a:focus-visible{background:#0b5b4e;color:#fff;outline:none}
+nav button{flex:none;margin-left:auto;background:var(--acc);color:#1b0b07;border:0;border-radius:8px;padding:10px 14px;font:600 14px Inter,sans-serif;cursor:pointer;min-height:40px}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:5}}
+main{padding:8px 16px 80px}
+h2{font:700 30px/1.1 "Inter Tight",sans-serif;margin:56px 0 8px;padding-top:18px;border-top:3px solid var(--band)}
+:root[data-theme=dark] h2{border-color:#3d9c88}
+h3{font:600 20px/1.25 "Inter Tight",sans-serif;margin:36px 0 6px}
+h3+p{color:var(--mute);font-size:14px;margin-top:0}
+details{background:var(--sol);border-left:4px solid var(--band);border-radius:0 10px 10px 0;margin:14px 0 8px;padding:0 18px}
+details[open]{padding-bottom:10px}
+summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px;color:light-dark(#00463c,#a8dcc9)}
+summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.m{overflow-x:auto;overflow-y:hidden;padding:4px 0;margin:10px 0}
+.katex{font-size:1.08em}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600}
+.scroll{overflow-x:auto;margin:14px 0}
+figure{margin:16px 0}figure img{display:block;width:100%;max-width:760px;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+footer{color:var(--mute);font-size:13px;text-align:center;padding:30px 16px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="w"><h1>Mechanik 3 – Aufgabensammlung</h1>
+<p>Klausurtypische Aufgaben zu Dynamics (Mechanics III), geordnet nach Syllabus. Erst selbst rechnen, dann die Lösung aufklappen.</p>
+<div class="stats"><div><b>40</b><span>Aufgaben</span></div><div><b>11 + 1</b><span>Themenblöcke + Moodle-Quiz</span></div><div><b>6</b><span>Altklausuren als Vorlage</span></div></div></div></header>
+<nav><div class="w"><a href="#ueberblick">Überblick</a><a href="#teil-a-kinematik-des-massenpun">Teil A</a><a href="#teil-b-kinetik-des-massenpunkt">Teil B</a><a href="#teil-c-massenpunktsysteme-und">Teil C</a><a href="#teil-d-kinematik-starrer-koerp">Teil D</a><a href="#teil-e-kinetik-starrer-koerper">Teil E</a><a href="#teil-f-stoesse-starrer-koerper">Teil F</a><a href="#teil-g-bewegte-bezugssysteme-e">Teil G</a><a href="#teil-h-lagrange-gleichungen-un">Teil H</a><a href="#teil-i-schwingungen-mit-einem">Teil I</a><a href="#teil-j-schwingungen-mit-mehrer">Teil J</a><a href="#teil-k-wellen-und-schwingungen">Teil K</a><a href="#teil-q-moodle-quiz-14-ersatzfe">Teil Q</a><a href="#kurzuebersicht-der-wichtigsten">Formeln</a><a href="#quellen">Quellen</a><button id="tog" type="button">Alle Lösungen öffnen</button></div></nav>
+<main><h2 id="ueberblick">Überblick</h2>
+<p>Die Sammlung enthält 40 Aufgaben: 31 klausurtypische Aufgaben in 11 Themenblöcken und 9 Aufgaben aus dem Moodle-Quiz 14 (Teil Q), geordnet nach dem Ablauf der Vorlesung laut Syllabus (Stand 2. September 2026). Jede Aufgabe nennt den Skript-Abschnitt (Dynamics Notes 2026), die Vorlesung mit Datum, die passende Übung und, wo vorhanden, eine Altklausur-Aufgabe desselben Typs. Die Lösung steht jeweils im aufklappbaren Block darunter: erst selbst rechnen, dann aufklappen.</p>
+<p>Die Vorlesung läuft zweimal pro Woche (Montag und Mittwoch, in Woche 1 nur am 16.09.), die Übung einmal pro Woche. Vorlesung N in der Tabelle entspricht der Foliendatei LectureN.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Teil</th>
+<th>Thema</th>
+<th>Skript</th>
+<th>Vorlesungen</th>
+<th>Übung</th>
+<th>Altklausur-Typ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Kinematik des Massenpunkts, Freiheitsgrade</td>
+<td>1–1.1.3</td>
+<td>1–2 (16.09., 21.09.)</td>
+<td>Woche 1–2</td>
+<td>HS 2025 A1.1</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Kinetik des Massenpunkts: LMB, AMB, WEB, Stoss</td>
+<td>1.2.1–1.2.4</td>
+<td>3–5 (23.09.–30.09.)</td>
+<td>Woche 2–3</td>
+<td>HS 2024 A1, FS 2025 A2</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Massenpunktsysteme, Stösse, variable Masse</td>
+<td>2–2.3</td>
+<td>6–7 (05.10., 07.10.)</td>
+<td>Woche 4–5</td>
+<td>Rakete: FS 2024 A1, FS 2025 A2, FS 2026 A3, HS 2025 A4</td>
+</tr>
+<tr>
+<td>D</td>
+<td>Starrkörperkinematik 2D und 3D</td>
+<td>3.1</td>
+<td>8–9 (12.10., 14.10.)</td>
+<td>Woche 5–6</td>
+<td>HS 2025 A1, HS 2023 A5, FS 2026 A4</td>
+</tr>
+<tr>
+<td>E</td>
+<td>Starrkörperkinetik: Trägheitstensor, AMB, Rollen/Gleiten, WEB</td>
+<td>3.2</td>
+<td>10–13 (19.10.–28.10.)</td>
+<td>Woche 6–7</td>
+<td>HS 2023 A1, FS 2024 A3</td>
+</tr>
+<tr>
+<td>F</td>
+<td>Starrkörperstösse</td>
+<td>3.3</td>
+<td>14 (02.11.)</td>
+<td>Woche 8</td>
+<td>HS 2023 A1</td>
+</tr>
+<tr>
+<td>G</td>
+<td>Drehungen, bewegte Bezugssysteme, Euler-Gleichungen, Kreisel</td>
+<td>3.4–3.5</td>
+<td>15–19 (06.11.–18.11.)</td>
+<td>Woche 8–10</td>
+<td>FS 2024 A3, FS 2025 A3, HS 2025 A3, HS 2023 A6</td>
+</tr>
+<tr>
+<td>H</td>
+<td>Lagrange-Gleichungen, Stabilität</td>
+<td>4–4.2</td>
+<td>20 (23.11.)</td>
+<td>Woche 11</td>
+<td>HS 2025 A5, HS 2023 A4</td>
+</tr>
+<tr>
+<td>I</td>
+<td>Schwingungen mit einem Freiheitsgrad</td>
+<td>4.3</td>
+<td>21–22 (27.11., 30.11.)</td>
+<td>Woche 11–12</td>
+<td>HS 2025 A2.4</td>
+</tr>
+<tr>
+<td>J</td>
+<td>Schwingungen mit mehreren Freiheitsgraden</td>
+<td>4.4</td>
+<td>23–24 (02.12., 07.12.)</td>
+<td>Woche 12–13</td>
+<td>HS 2025 A2, FS 2026 A2, HS 2024 A2</td>
+</tr>
+<tr>
+<td>K</td>
+<td>Deformierbare Körper, Ersatzfedern, Wellen in Stäben</td>
+<td>5.1–5.3</td>
+<td>25 (09.12.) und 14.12.</td>
+<td>Woche 13–14</td>
+<td>HS 2023 A2, HS 2025 A2</td>
+</tr>
+</tbody>
+</table></div>
+<p>Notation wie in Vorlesung und Altklausuren: Basis e₁, e₂, e₃, mitbewegte Basis eᴹ, Eigenkreisfrequenz ω₀, Abklingkonstante δ, Dämpfungsgrad D = δ/ω₀, Frequenzverhältnis η = Ω/ω₀, Vergrösserungsfunktion V.</p>
+<h2 id="teil-a-kinematik-des-massenpun">Teil A – Kinematik des Massenpunkts</h2>
+<h3>A1 Perle auf rotierendem Stab (Polarkoordinaten)</h3>
+<p>Quelle: Skript 1.1.3 · Vorlesung 2 (21.09.) · Übung Woche 2</p>
+<p>Ein Stab dreht sich in der horizontalen Ebene mit konstanter Winkelgeschwindigkeit ω um seinen Endpunkt O. Eine Perle der Masse m gleitet reibungsfrei auf dem Stab, ihr Abstand zu O ist r(t) = r₀ cosh(ωt). Gravitation wirkt senkrecht zur Ebene und spielt keine Rolle.</p>
+<ol>
+<li>Bestimme Geschwindigkeit v und Beschleunigung a der Perle in Polarkoordinaten.</li>
+<li>Welche Kraft übt der Stab auf die Perle aus?</li>
+<li>Zeige, dass r(t) mit der Reibungsfreiheit verträglich ist.</li>
+</ol>
+<details>
+<summary>Lösung A1</summary>
+<p>Mit θ̇ = ω und θ̈ = 0 gelten die Polarkoordinaten-Formeln:</p>
+<div class="m">\boldsymbol v = \dot r\,\boldsymbol e_r + r\dot\theta\,\boldsymbol e_\theta = r_0\omega\left(\sinh\omega t\,\boldsymbol e_r + \cosh\omega t\,\boldsymbol e_\theta\right)</div>
+<div class="m">\boldsymbol a = \left(\ddot r - r\dot\theta^2\right)\boldsymbol e_r + \left(r\ddot\theta + 2\dot r\dot\theta\right)\boldsymbol e_\theta = 0\,\boldsymbol e_r + 2r_0\omega^2\sinh\omega t\,\boldsymbol e_\theta</div>
+<p>Der Betrag der Geschwindigkeit ist r₀ω·√(cosh 2ωt), weil sinh² + cosh² = cosh 2ωt.</p>
+<p>LMB: Die radiale Komponente der Beschleunigung ist null. Also braucht es keine radiale Kraft, was zur reibungsfreien Führung passt (Teil 3). Der Stab drückt nur senkrecht zu sich selbst:</p>
+<div class="m">\boldsymbol N = m\boldsymbol a = 2mr_0\omega^2\sinh(\omega t)\,\boldsymbol e_\theta</div>
+<p>Merke: Der Term 2ṙθ̇ ist die Coriolis-Beschleunigung. Sie wächst mit der radialen Geschwindigkeit.</p>
+</details>
+<h3>A2 Freiheitsgrade eines ebenen Mechanismus</h3>
+<p>Quelle: Skript 1.1 (Zwangsbedingungen) und 3.1 · Vorlesung 1 (16.09.) · Übung Woche 1 · Typ HS 2025 Aufgabe 1.1, FS 2026 Aufgabe 1</p>
+<p>Drei starre Stäbe AB, BC, CD sind in B und C gelenkig verbunden. A ist ein Festlager am Boden. D ist ein Gelenk auf einem Rollenlager, das sich nur horizontal bewegen kann. Im Punkt C ist zusätzlich eine Scheibe mit ihrem Mittelpunkt drehbar gelagert. Alles bewegt sich in der Ebene.</p>
+<p>Wie viele Freiheitsgrade hat das System? Wie viele ohne die Scheibe?</p>
+<details>
+<summary>Lösung A2</summary>
+<p>Variante “Punkte zählen” wie in der Musterlösung HS 2025: Die Punkte A, B, C, D sind Massenpunkte mit je 2 Freiheitsgraden in der Ebene, zusammen 8. Die drei Stäbe liefern je 1 Bindung (fester Abstand): −3. Das Festlager A liefert 2 Bindungen, das Rollenlager D 1 Bindung: −3. Ohne Scheibe bleiben</p>
+<div class="m">f = 4\cdot 2 - 3 - 2 - 1 = 2</div>
+<p>Die frei drehbare Scheibe in C bringt ihre Rotation als zusätzlichen Freiheitsgrad mit: f = 3.</p>
+<p>Kontrolle mit Körpern: 3 Stäbe à 3 Freiheitsgrade = 9; Gelenke A, B, C je 2 Bindungen, Rollengelenk D 2 Bindungen (Gelenk) minus 1 Freiheit (Rolle) = 1 Bindung ergibt 9 − 2 − 2 − 2 − 1 = 2. Typischer Fehler: Rollen ohne Schlupf zählen. Eine Scheibe, die zusätzlich rollt, verliert ihre Drehung wieder (Rollbedingung = 1 Bindung).</p>
+</details>
+<h3>A3 Schraubenlinie (natürliche Koordinaten)</h3>
+<p>Quelle: Skript 1.1.3 (Raumkurven) · Vorlesung 2 (21.09.) · Übung Woche 2</p>
+<p>Ein Punkt bewegt sich auf r(t) = R cos(ωt) e₁ + R sin(ωt) e₂ + cωt e₃ mit konstanten R, c, ω. Bestimme Bahngeschwindigkeit, Tangential- und Normalbeschleunigung sowie den Krümmungsradius ρ der Bahn.</p>
+<details>
+<summary>Lösung A3</summary>
+<div class="m">\boldsymbol v = \omega\left(-R\sin\omega t\,\boldsymbol e_1 + R\cos\omega t\,\boldsymbol e_2 + c\,\boldsymbol e_3\right),\qquad v = |\boldsymbol v| = \omega\sqrt{R^2 + c^2} = \text{konst.}</div>
+<p>Da v konstant ist, ist die Tangentialbeschleunigung v̇ = 0. Die gesamte Beschleunigung ist normal:</p>
+<div class="m">\boldsymbol a = -R\omega^2\left(\cos\omega t\,\boldsymbol e_1 + \sin\omega t\,\boldsymbol e_2\right),\qquad a_n = R\omega^2 = \frac{v^2}{\rho}</div>
+<div class="m">\rho = \frac{v^2}{a_n} = \frac{R^2 + c^2}{R}</div>
+<p>Für c → 0 ergibt sich der Kreis (ρ = R), für grosse Steigung wird die Bahn fast gerade (ρ → ∞).</p>
+</details>
+<h2 id="teil-b-kinetik-des-massenpunkt">Teil B – Kinetik des Massenpunkts</h2>
+<h3>B1 Ablösen von einer glatten Halbkugel</h3>
+<p>Quelle: Skript 1.2.1 und 1.2.3 · Vorlesungen 3 und 5 (23.09., 30.09.) · Übung Woche 3 · Typ FS 2025 Aufgabe 2 (Ablösen von einer Kreisbahn)</p>
+<p>Ein Massenpunkt m startet oben auf einer glatten, fest stehenden Halbkugel (Radius R) mit der horizontalen Geschwindigkeit v₀ und gleitet reibungsfrei hinab. φ ist der Winkel zur Vertikalen.</p>
+<ol>
+<li>Bestimme die Normalkraft N(φ).</li>
+<li>Bei welchem Winkel φ* löst sich der Punkt ab? Wie gross darf v₀ höchstens sein, damit er überhaupt erst auf der Kugel gleitet?</li>
+</ol>
+<details>
+<summary>Lösung B1</summary>
+<p>WEB zwischen Start und Winkel φ (Höhenverlust R(1 − cos φ)):</p>
+<div class="m">v^2 = v_0^2 + 2gR\,(1-\cos\varphi)</div>
+<p>LMB in radialer Richtung (Richtung zum Kugelmittelpunkt):</p>
+<div class="m">mg\cos\varphi - N = m\,\frac{v^2}{R}\quad\Rightarrow\quad N(\varphi) = mg\,(3\cos\varphi - 2) - \frac{m v_0^2}{R}</div>
+<p>Ablösen bei N = 0:</p>
+<div class="m">\cos\varphi^* = \frac{2}{3} + \frac{v_0^2}{3gR}</div>
+<p>Für v₀ = 0 folgt cos φ* = 2/3, also φ* ≈ 48,2°. Für v₀² ≥ gR ist schon N(0) ≤ 0: der Punkt hebt sofort ab. Achtung: Bei einer rollenden Scheibe (wie FS 2025) steckt zusätzlich Rotationsenergie in der WEB, dann gilt cos φ* = 4/7 für den Start aus der Ruhe.</p>
+</details>
+<h3>B2 Block auf rauer Schräge gegen eine Feder</h3>
+<p>Quelle: Skript 1.2.3 (konservative und nicht-konservative Kräfte) · Vorlesung 4 (28.09.) · Übung Woche 3</p>
+<p>Ein Block (Masse m) startet aus der Ruhe auf einer Schräge mit Neigung α und Gleitreibungskoeffizient μ (tan α &gt; μ). Nach der Strecke L trifft er auf eine Feder (Steifigkeit k) parallel zur Schräge. Wie stark wird die Feder maximal zusammengedrückt?</p>
+<details>
+<summary>Lösung B2</summary>
+<p>WEB mit Reibungsarbeit über die gesamte Strecke L + s bis zum Stillstand:</p>
+<div class="m">mg\sin\alpha\,(L+s) - \mu mg\cos\alpha\,(L+s) = \frac{1}{2}ks^2</div>
+<p>Mit F = mg(sin α − μ cos α) ist das ½ks² − Fs − FL = 0, also (positive Wurzel):</p>
+<div class="m">s_{\max} = \frac{F + \sqrt{F^2 + 2kFL}}{k},\qquad F = mg\left(\sin\alpha - \mu\cos\alpha\right)</div>
+<p>Kontrolle: Für L = 0 folgt s = 2F/k, das Doppelte der statischen Auslenkung F/k (typisch bei plötzlich aufgebrachter Last).</p>
+</details>
+<h3>B3 Zentraler Stoss und Pendel</h3>
+<p>Quelle: Skript 1.2.4 (Stoss) · Vorlesung 5 (30.09.) · Übung Woche 3 und 5</p>
+<p>Ein Massenpunkt m trifft mit v₀ zentral auf einen ruhenden Massenpunkt 2m, der an einem Faden der Länge l hängt. Die Stosszahl ist e.</p>
+<ol>
+<li>Bestimme die Geschwindigkeiten direkt nach dem Stoss.</li>
+<li>Wie viel kinetische Energie geht verloren?</li>
+<li>Um welchen Winkel φ_max schwingt das Pendel aus?</li>
+</ol>
+<details>
+<summary>Lösung B3</summary>
+<p>Impulserhaltung und Stosszahl:</p>
+<div class="m">m v_0 = m v_1&#x27; + 2m v_2&#x27;,\qquad e = \frac{v_2&#x27; - v_1&#x27;}{v_0}</div>
+<div class="m">v_1&#x27; = \frac{1-2e}{3}\,v_0,\qquad v_2&#x27; = \frac{1+e}{3}\,v_0</div>
+<p>Energieverlust mit der reduzierten Masse μ = m·2m/(3m) = 2m/3:</p>
+<div class="m">\Delta T = \frac{1}{2}\,\mu\,(1-e^2)\,v_0^2 = \frac{1-e^2}{3}\,m v_0^2</div>
+<p>WEB für das Pendel:</p>
+<div class="m">\frac{1}{2}v_2&#x27;^2 = g l\,(1-\cos\varphi_{\max})\quad\Rightarrow\quad \cos\varphi_{\max} = 1 - \frac{(1+e)^2 v_0^2}{18\,g l}</div>
+<p>Für e &gt; ½ prallt m zurück (v₁′ &lt; 0), für e = ½ bleibt es liegen.</p>
+</details>
+<h3>B4 Faden durch ein Loch (Drehimpulserhaltung)</h3>
+<p>Quelle: Skript 1.2.2 (AMB) · Vorlesung 3 (23.09.) · Übung Woche 2</p>
+<p>Ein Massenpunkt m kreist reibungsfrei auf einem Tisch mit Radius r₀ und Geschwindigkeit v₀. Der Faden läuft durch ein Loch im Tischmittelpunkt. Er wird langsam bis auf r₀/2 eingezogen. Bestimme die neue Geschwindigkeit, die Fadenkraft und die geleistete Arbeit.</p>
+<details>
+<summary>Lösung B4</summary>
+<p>Die Fadenkraft ist zentral, also ist der Drehimpuls um das Loch erhalten:</p>
+<div class="m">m r_0 v_0 = m\,\frac{r_0}{2}\,v_1\quad\Rightarrow\quad v_1 = 2v_0</div>
+<p>Fadenkraft am Ende: S = m v₁²/(r₀/2) = 8 m v₀²/r₀ (vorher m v₀²/r₀). Die Arbeit der Fadenkraft ist die Änderung der kinetischen Energie:</p>
+<div class="m">W = \frac{1}{2}m\left(4v_0^2 - v_0^2\right) = \frac{3}{2}\,m v_0^2</div>
+<p>Energie ist hier nicht erhalten, weil die Fadenkraft am bewegten Punkt Arbeit leistet. Der Drehimpuls bleibt erhalten, weil ihr Moment um das Loch null ist.</p>
+</details>
+<h2 id="teil-c-massenpunktsysteme-und">Teil C – Massenpunktsysteme und variable Masse</h2>
+<h3>C1 Senkrecht startende Rakete</h3>
+<p>Quelle: Skript 2.3 (variable Masse) · Vorlesung 7 (07.10.) · Übung Woche 5 · Typ FS 2024 Aufgabe 1, HS 2025 Aufgabe 4</p>
+<p>Eine Rakete der Anfangsmasse m₀ startet aus der Ruhe senkrecht nach oben. Ihre Masse nimmt ab gemäss m(t) = m₀ − βt. Das Gas tritt mit der konstanten Relativgeschwindigkeit −u e₂ aus. Gravitation g wirkt nach unten, Luftwiderstand wird vernachlässigt.</p>
+<ol>
+<li>Leite die Bewegungsgleichung her.</li>
+<li>Welche Bedingung muss β erfüllen, damit die Rakete abhebt?</li>
+<li>Bestimme v(t).</li>
+</ol>
+<details>
+<summary>Lösung C1</summary>
+<p>Impulsbilanz zwischen t und t + dt (die Masse −dm &gt; 0 wird mit Geschwindigkeit v − u ausgestossen):</p>
+<div class="m">(m+\mathrm dm)(v+\mathrm dv) + (-\mathrm dm)(v-u) - mv = -mg\,\mathrm dt\quad\Rightarrow\quad m\dot v = -u\,\dot m - mg</div>
+<p>Mit ṁ = −β ist der Schub βu:</p>
+<div class="m">(m_0-\beta t)\,\dot v = \beta u - (m_0-\beta t)\,g</div>
+<p>Abheben verlangt v̇(0) &gt; 0, also βu &gt; m₀g. Integration mit v(0) = 0:</p>
+<div class="m">v(t) = u\,\ln\!\frac{m_0}{m_0-\beta t} - g\,t</div>
+<p>Variante FS 2025 Aufgabe 2 (Rakete gleitet horizontal mit Reibung μ, m = mᵢ(1 − γt)): dort ersetzt μg das g, und es gilt v(t) = −u ln(1 − γt) − μgt.</p>
+</details>
+<h3>C2 Explosion eines Massenpunkts</h3>
+<p>Quelle: Skript 2.1–2.2 (Schwerpunktsatz) · Vorlesung 6 (05.10.) · Übung Woche 4 · Typ HS 2024 Aufgabe 1</p>
+<p>Ein Massenpunkt 3m fliegt mit v₀ unter dem Winkel α zur Horizontalen. In diesem Moment explodiert er in A (Masse m) und B (Masse 2m). Direkt nach der Explosion ist A in Ruhe.</p>
+<ol>
+<li>Bestimme die Geschwindigkeit von B direkt nach der Explosion.</li>
+<li>Wie viel Energie hat die Explosion freigesetzt?</li>
+<li>Auf welcher Bahn bewegt sich der Gesamtschwerpunkt, solange beide Teile fliegen?</li>
+</ol>
+<details>
+<summary>Lösung C2</summary>
+<p>Die Explosionskräfte sind innere Kräfte. Während der kurzen Explosion ist der Impuls erhalten (Gravitation ist keine Stosskraft):</p>
+<div class="m">3m\,\boldsymbol v_0 = m\cdot\boldsymbol 0 + 2m\,\boldsymbol v_B\quad\Rightarrow\quad \boldsymbol v_B = \frac{3}{2}\,\boldsymbol v_0</div>
+<p>Freigesetzte Energie = Zuwachs der kinetischen Energie:</p>
+<div class="m">\Delta E = \frac{1}{2}\,2m\left(\frac{3}{2}v_0\right)^2 - \frac{1}{2}\,3m\,v_0^2 = \frac{3}{4}\,m v_0^2</div>
+<p>Nach dem Schwerpunktsatz gilt 3m a_S = 3m g. Der Schwerpunkt fliegt auf der ursprünglichen Wurfparabel weiter, bis eines der Teile auf den Boden trifft (dann wirkt eine äussere Kraft).</p>
+</details>
+<h3>C3 Sand fällt auf ein Förderband</h3>
+<p>Quelle: Skript 2.3 · Vorlesung 7 (07.10.) · Übung Woche 5</p>
+<p>Sand fällt senkrecht mit der Massenrate μ (in kg/s) auf ein Förderband, das sich mit konstanter Geschwindigkeit v bewegt. Welche Kraft F braucht der Antrieb? Welche Leistung bringt er auf, und wohin geht sie?</p>
+<details>
+<summary>Lösung C3</summary>
+<p>Der horizontale Impuls des Systems Band + Sand wächst pro Zeit um μv:</p>
+<div class="m">F = \frac{\mathrm d}{\mathrm dt}(m v) = \dot m\,v = \mu v,\qquad P = F v = \mu v^2</div>
+<p>Die kinetische Energie des Sandes wächst nur um ½μv² pro Zeit. Die andere Hälfte, ½μv², wird durch Reibung zwischen Sand und Band dissipiert, während der Sand auf Bandgeschwindigkeit beschleunigt wird. Das ist ein vollkommen plastischer Stoss im Dauerbetrieb.</p>
+</details>
+<h2 id="teil-d-kinematik-starrer-koerp">Teil D – Kinematik starrer Körper</h2>
+<h3>D1 Leiter an der Wand (Momentanpol)</h3>
+<p>Quelle: Skript 3.1 (ebene Starrkörperkinematik, Momentanpol) · Vorlesung 8 (12.10.) · Übung Woche 5–6 · Typ HS 2025 Aufgabe 1.2–1.3, HS 2023 Aufgabe 5</p>
+<p>Ein Stab AB der Länge L lehnt an einer Wand. A gleitet auf dem Boden mit der Geschwindigkeit v_A von der Wand weg, B gleitet an der Wand. θ ist der Winkel zwischen Stab und Boden.</p>
+<ol>
+<li>Wo liegt der Momentanpol P?</li>
+<li>Bestimme ω, v_B und die Geschwindigkeit des Mittelpunkts C in Abhängigkeit von θ.</li>
+</ol>
+<details>
+<summary>Lösung D1</summary>
+<p>A bewegt sich horizontal, also liegt P auf der Vertikalen durch A. B bewegt sich vertikal, also liegt P auf der Horizontalen durch B. Mit dem Ursprung in der Wandecke ist A = (L cos θ, 0), B = (0, L sin θ) und damit P = (L cos θ, L sin θ).</p>
+<p>Abstand PA = L sin θ und PB = L cos θ:</p>
+<div class="m">\omega = \frac{v_A}{L\sin\theta},\qquad v_B = \omega\,L\cos\theta = v_A\cot\theta\ \text{(nach unten)}</div>
+<p>Der Mittelpunkt C ist L/2 von P entfernt (P, A, B, Wandecke bilden ein Rechteck, C ist dessen Mittelpunkt):</p>
+<div class="m">v_C = \omega\,\frac{L}{2} = \frac{v_A}{2\sin\theta}</div>
+<p>Kontrolle mit der Geschwindigkeitstransferformel: v_B = v_A + ω × r_AB ergibt dasselbe. Der Schwerpunkt bewegt sich auf einem Kreis mit Radius L/2 um die Wandecke.</p>
+</details>
+<h3>D2 Beschleunigungen an einer rollenden Scheibe</h3>
+<p>Quelle: Skript 3.1.1 · Vorlesung 8 (12.10.) · Übung Woche 6</p>
+<p>Eine Scheibe (Radius R) rollt ohne Schlupf auf einer horizontalen Ebene. Ihr Mittelpunkt hat die Geschwindigkeit v e₁ und die Beschleunigung a e₁. Bestimme Geschwindigkeit und Beschleunigung des Kontaktpunkts K und des obersten Punkts T.</p>
+<details>
+<summary>Lösung D2</summary>
+<p>Rollbedingung: ω = −(v/R) e₃ und ω̇ = −(a/R) e₃. Mit der Beschleunigungstransferformel a_Q = a_M + ω̇ × r_MQ + ω × (ω × r_MQ):</p>
+<div class="m">\boldsymbol v_K = \boldsymbol 0,\qquad \boldsymbol a_K = \frac{v^2}{R}\,\boldsymbol e_2</div>
+<div class="m">\boldsymbol v_T = 2v\,\boldsymbol e_1,\qquad \boldsymbol a_T = 2a\,\boldsymbol e_1 - \frac{v^2}{R}\,\boldsymbol e_2</div>
+<p>Typischer Fehler: Der Kontaktpunkt hat zwar keine Geschwindigkeit, aber eine Beschleunigung, die zum Mittelpunkt zeigt. Deshalb darf man die AMB nur dann ohne Zusatzterm um K aufstellen, wenn (wie bei der homogenen Scheibe auf ebenem Grund) a_K parallel zu r_KS ist.</p>
+</details>
+<h3>D3 Rollende Scheibe auf Kreisbahn (3D)</h3>
+<p>Quelle: Skript 3.1.1 (3D-Kinematik) · Vorlesung 9 (14.10.) · Übung Woche 6 · Typ FS 2026 Aufgabe 4</p>
+<p>Eine dünne Scheibe (Radius R) sitzt auf einer masselosen horizontalen Achse der Länge L. Die Achse ist in O auf Höhe R so gelagert, dass sie sich um die Vertikale e₂ drehen kann. Die Scheibe steht senkrecht, rollt ohne Schlupf auf dem Boden und umläuft O mit der konstanten Winkelgeschwindigkeit Ω e₂.</p>
+<ol>
+<li>Bestimme die Eigendrehrate ω_s der Scheibe relativ zur Achse.</li>
+<li>Bestimme den Winkelgeschwindigkeitsvektor ω und die Winkelbeschleunigung α der Scheibe.</li>
+</ol>
+<details>
+<summary>Lösung D3</summary>
+<p>Mitbewegte Basis: e_r zeigt entlang der Achse von O zur Scheibe, e₂ nach oben. Der Mittelpunkt bewegt sich mit v_M = ΩL in Richtung Ω e₂ × e_r.</p>
+<p>Rollbedingung: Der Kontaktpunkt hat keine Geschwindigkeit, also muss die Eigendrehung die Geschwindigkeit ΩL des Mittelpunkts kompensieren:</p>
+<div class="m">\omega_s R = \Omega L\quad\Rightarrow\quad \omega_s = \frac{L}{R}\,\Omega</div>
+<p>Gesamte Winkelgeschwindigkeit (Eigendrehung entgegen e_r):</p>
+<div class="m">\boldsymbol\omega = \Omega\,\boldsymbol e_2 - \frac{L}{R}\,\Omega\,\boldsymbol e_r</div>
+<p>ω zeigt entlang der Verbindungslinie von O zum Kontaktpunkt: Diese Linie ist die momentane Drehachse, denn beide Punkte haben die Geschwindigkeit null.</p>
+<p>Der Betrag von ω ist konstant, aber e_r dreht sich mit Ω e₂ mit (ė_r = Ω e₂ × e_r):</p>
+<div class="m">\boldsymbol\alpha = \dot{\boldsymbol\omega} = -\frac{L}{R}\,\Omega\;\Omega\boldsymbol e_2\times\boldsymbol e_r</div>
+<p>Der Betrag ist |α| = (L/R)Ω², die Richtung horizontal und senkrecht zur Achse. Das ist der Standardfall „ω konstant im mitdrehenden System, aber nicht im Inertialsystem“.</p>
+</details>
+<h2 id="teil-e-kinetik-starrer-koerper">Teil E – Kinetik starrer Körper</h2>
+<h3>E1 Angestossene Scheibe: vom Gleiten zum Rollen</h3>
+<p>Quelle: Skript 3.2.2 und 3.2.4 (Rollen oder Gleiten) · Vorlesung 12 (26.10.) · Übung Woche 7 · Typ HS 2023 Aufgabe 1</p>
+<p>Eine homogene Scheibe (Masse m, Radius R) wird auf rauem Boden (Gleitreibung μ) mit der Schwerpunktsgeschwindigkeit v₀ und ohne Drehung losgeschickt.</p>
+<ol>
+<li>Nach welcher Zeit t* rollt sie ohne Schlupf? Wie schnell ist sie dann?</li>
+<li>Wie viel Energie wurde durch Reibung dissipiert?</li>
+</ol>
+<details>
+<summary>Lösung E1</summary>
+<p>Während des Gleitens wirkt die Reibung μmg entgegen der Bewegung. LMB und AMB um den Schwerpunkt mit I_S = ½mR²:</p>
+<div class="m">m\dot v = -\mu mg\ \Rightarrow\ v(t) = v_0 - \mu g t,\qquad \frac{1}{2}mR^2\dot\omega = \mu mgR\ \Rightarrow\ \omega(t) = \frac{2\mu g}{R}\,t</div>
+<p>Rollen beginnt bei v = Rω:</p>
+<div class="m">v_0 - \mu g t^* = 2\mu g t^*\quad\Rightarrow\quad t^* = \frac{v_0}{3\mu g},\qquad v^* = \frac{2}{3}\,v_0</div>
+<p>Kinetische Energie beim Rollen: T = ½mv*² + ½I_Sω*² = ¾mv*². Dissipiert:</p>
+<div class="m">\Delta E = \frac{1}{2}m v_0^2 - \frac{3}{4}\,m\left(\frac{2}{3}v_0\right)^2 = \frac{1}{6}\,m v_0^2</div>
+<p>Schneller Weg: Der Drehimpuls um einen Bodenpunkt ist erhalten (die Reibung greift am Boden an, Gewicht und Normalkraft heben sich auf). m v₀ R = m v* R + ½mR² v*/R ergibt direkt v* = ⅔v₀.</p>
+</details>
+<h3>E2 Rollt oder rutscht die Scheibe die Schräge hinab?</h3>
+<p>Quelle: Skript 3.2.4 · Vorlesung 12 (26.10.) · Übung Woche 7</p>
+<p>Eine homogene Scheibe (m, R) wird auf einer Schräge mit Neigung α aus der Ruhe losgelassen. Der Haftreibungskoeffizient ist μ. Bestimme die Beschleunigung beim reinen Rollen und die Bedingung dafür.</p>
+<details>
+<summary>Lösung E2</summary>
+<p>AMB um den Kontaktpunkt mit I_K = ½mR² + mR² = 3/2·mR² (Steiner):</p>
+<div class="m">\frac{3}{2}mR^2\,\frac{a}{R} = mgR\sin\alpha\quad\Rightarrow\quad a = \frac{2}{3}\,g\sin\alpha</div>
+<p>LMB entlang der Schräge liefert die nötige Haftkraft:</p>
+<div class="m">H = mg\sin\alpha - ma = \frac{1}{3}\,mg\sin\alpha \le \mu\,mg\cos\alpha\quad\Rightarrow\quad \tan\alpha \le 3\mu</div>
+<p>Ist tan α &gt; 3μ, gleitet die Scheibe. Dann gilt a = g(sin α − μ cos α) und Rω̇ = 2μg cos α. Für einen Ring wäre die Grenze tan α ≤ 2μ, für eine Vollkugel tan α ≤ 7μ/2.</p>
+</details>
+<h3>E3 Trägheitstensor eines Schwungrads (Steiner)</h3>
+<p>Quelle: Skript 3.2.3 (Trägheitstensor, Satz von Steiner) · Vorlesung 11 (21.10.) · Übung Woche 7 · Typ FS 2024 Aufgabe 3, HS 2025 Aufgabe 3</p>
+<p>Eine dünne Scheibe (Masse m, Radius R) liegt in der e₁-e₂-Ebene, ihre Achse ist e₃. Am Rand sind vier dünne Stäbe (je Masse m, Länge R) radial angebracht. Sie reichen von R bis 2R entlang +e₁, −e₁, +e₂ und −e₂. Bestimme den Trägheitstensor bezüglich des Scheibenmittelpunkts.</p>
+<details>
+<summary>Lösung E3</summary>
+<p>Scheibe: I₃₃ = ½mR², I₁₁ = I₂₂ = ¼mR².</p>
+<p>Stab entlang e₁ mit Schwerpunkt bei 3R/2. Für Achsen senkrecht zum Stab gilt Steiner:</p>
+<div class="m">I_\perp = \frac{mR^2}{12} + m\left(\frac{3R}{2}\right)^2 = \frac{28}{12}\,mR^2 = \frac{7}{3}\,mR^2</div>
+<p>Um seine eigene Längsachse hat der dünne Stab das Moment null. Die Stäbe entlang ±e₁ tragen also je 7/3·mR² zu I₂₂ und I₃₃ bei, die Stäbe entlang ±e₂ je 7/3·mR² zu I₁₁ und I₃₃. Summe:</p>
+<div class="m">\boldsymbol I_O = mR^2\begin{pmatrix} \frac{59}{12} &amp; 0 &amp; 0\\ 0 &amp; \frac{59}{12} &amp; 0\\ 0 &amp; 0 &amp; \frac{59}{6}\end{pmatrix}</div>
+<p>Deviationsmomente verschwinden wegen der Symmetrie. Kontrolle für ebene Körper: I₃₃ = I₁₁ + I₂₂ stimmt.</p>
+</details>
+<h3>E4 Fallender Stab am Gelenk</h3>
+<p>Quelle: Skript 3.2.2 und 3.2.5 (AMB, WEB) · Vorlesungen 10 und 13 (19.10., 28.10.) · Übung Woche 6–7</p>
+<p>Ein homogener Stab (Masse m, Länge L) ist an einem Ende reibungsfrei gelenkig gelagert. Er wird in horizontaler Lage aus der Ruhe losgelassen.</p>
+<ol>
+<li>Bestimme Winkelbeschleunigung und Lagerkraft direkt nach dem Loslassen.</li>
+<li>Bestimme Winkelgeschwindigkeit und Lagerkraft in der senkrechten Lage.</li>
+</ol>
+<details>
+<summary>Lösung E4</summary>
+<p>Trägheitsmoment um das Lager: I_O = ⅓mL².</p>
+<p>Teil 1: AMB um O mit ω = 0, danach LMB in vertikaler Richtung (a_S = α·L/2 nach unten):</p>
+<div class="m">\frac{1}{3}mL^2\,\alpha = mg\,\frac{L}{2}\ \Rightarrow\ \alpha = \frac{3g}{2L},\qquad A = mg - m\,\frac{3g}{4} = \frac{1}{4}\,mg\ \text{(nach oben)}</div>
+<p>Teil 2: WEB von horizontal bis senkrecht, dann LMB mit Zentripetalbeschleunigung ω²L/2 zum Lager hin (α = 0 in dieser Lage):</p>
+<div class="m">mg\,\frac{L}{2} = \frac{1}{2}\cdot\frac{1}{3}mL^2\omega^2\ \Rightarrow\ \omega = \sqrt{\frac{3g}{L}},\qquad A = mg + m\omega^2\frac{L}{2} = \frac{5}{2}\,mg</div>
+</details>
+<h2 id="teil-f-stoesse-starrer-koerper">Teil F – Stösse starrer Körper</h2>
+<h3>F1 Stoss gegen einen hängenden Stab (Stossmittelpunkt)</h3>
+<p>Quelle: Skript 3.3 · Vorlesung 14 (02.11.) · Übung Woche 8</p>
+<p>Ein homogener Stab (Masse M, Länge L) hängt in Ruhe an einem Gelenk an seinem oberen Ende. Ein Massenpunkt m trifft ihn horizontal mit v₀ im Abstand d unter dem Gelenk. Die Stosszahl ist e.</p>
+<ol>
+<li>Bestimme die Winkelgeschwindigkeit des Stabs nach dem Stoss.</li>
+<li>Für welches d überträgt das Gelenk keinen Kraftstoss?</li>
+</ol>
+<details>
+<summary>Lösung F1</summary>
+<p>Die einzige äussere Stosskraft greift im Gelenk an. Der Drehimpuls des Systems um das Gelenk ist daher erhalten (I = ⅓ML²):</p>
+<div class="m">m v_0 d = m v&#x27; d + I\,\omega,\qquad e = \frac{\omega d - v&#x27;}{v_0}</div>
+<p>Einsetzen von v′ = ωd − ev₀:</p>
+<div class="m">\omega = \frac{(1+e)\,m d\,v_0}{I + m d^2} = \frac{(1+e)\,m d\,v_0}{\frac{1}{3}ML^2 + m d^2}</div>
+<p>Teil 2: Sei P der Kraftstoss vom Massenpunkt auf den Stab. Für den Stab allein gilt AMB um das Gelenk Iω = Pd und LMB Mω·L/2 = P + P_G. Mit P_G = 0 folgt</p>
+<div class="m">d = \frac{I}{M\,L/2} = \frac{2}{3}\,L</div>
+<p>Das ist der Stossmittelpunkt (beim Baseballschläger der „Sweet Spot“).</p>
+</details>
+<h3>F2 Rollende Scheibe trifft eine Stufe</h3>
+<p>Quelle: Skript 3.3 · Vorlesung 14 (02.11.) · Übung Woche 8 · Typ HS 2023 Aufgabe 1 (Stoss einer Scheibe)</p>
+<p>Eine homogene Scheibe (m, R) rollt mit der Geschwindigkeit v ohne Schlupf auf eine Stufe der Höhe h &lt; R zu. Der Stoss mit der Kante ist vollkommen plastisch, die Scheibe haftet an der Kante und dreht sich um sie.</p>
+<ol>
+<li>Bestimme die Winkelgeschwindigkeit ω′ direkt nach dem Stoss.</li>
+<li>Wie gross muss v mindestens sein, damit die Scheibe die Stufe erklimmt?</li>
+</ol>
+<details>
+<summary>Lösung F2</summary>
+<p>Während des Stosses greift die Stosskraft an der Kante E an. Also ist der Drehimpuls um E erhalten. Vorher: Translationsanteil mit Hebelarm R − h plus Eigendrehimpuls ½mR²·v/R. Nachher: Drehung um E mit I_E = 3/2·mR²:</p>
+<div class="m">m v\,(R-h) + \frac{1}{2}mR\,v = \frac{3}{2}mR^2\,\omega&#x27;\quad\Rightarrow\quad \omega&#x27; = \frac{(3R-2h)\,v}{3R^2}</div>
+<p>WEB beim Hochdrehen (Schwerpunkt steigt um h):</p>
+<div class="m">\frac{1}{2}\cdot\frac{3}{2}mR^2\,\omega&#x27;^2 \ge mgh\quad\Rightarrow\quad v \ge \frac{2R\sqrt{3gh}}{3R-2h}</div>
+<p>Zusätzlich darf die Scheibe beim Hochdrehen nicht von der Kante abheben (Normalkraft ≥ 0). Bei Klausuraufgaben wird das oft separat abgefragt.</p>
+</details>
+<h2 id="teil-g-bewegte-bezugssysteme-e">Teil G – Bewegte Bezugssysteme, Euler-Gleichungen, Kreisel</h2>
+<h3>G1 Massenpunkt in einer rotierenden Nut (Scheinkräfte)</h3>
+<p>Quelle: Skript 3.4.2–3.4.3 (bewegte Bezugssysteme, Trägheitskräfte) · Vorlesungen 16–17 (09.11., 11.11.) · Übung Woche 9</p>
+<p>Eine Scheibe dreht sich in der horizontalen Ebene mit konstantem Ω e₃. In einer radialen, reibungsfreien Nut wird ein Massenpunkt m von einem Faden mit konstanter Relativgeschwindigkeit u nach aussen geführt.</p>
+<ol>
+<li>Bestimme die Kräfte von Nut und Faden auf den Massenpunkt im Abstand r.</li>
+<li>Interpretiere das Ergebnis im mitrotierenden System.</li>
+<li>Der Faden reisst bei r = r₀. Wie bewegt sich der Punkt danach in der Nut?</li>
+</ol>
+<details>
+<summary>Lösung G1</summary>
+<p>Inertial in Polarkoordinaten mit ṙ = u, r̈ = 0, θ̇ = Ω:</p>
+<div class="m">\boldsymbol a = -r\Omega^2\,\boldsymbol e_r + 2u\Omega\,\boldsymbol e_\theta\quad\Rightarrow\quad \boldsymbol S = -m r\Omega^2\,\boldsymbol e_r,\qquad \boldsymbol N = 2mu\Omega\,\boldsymbol e_\theta</div>
+<p>Im mitrotierenden System ist die Relativbeschleunigung null. Der Faden hält der Zentrifugalkraft −mΩ × (Ω × r) = mΩ²r e_r das Gleichgewicht, die Nutwand der Corioliskraft −2mΩ × v_rel = −2muΩ e_θ.</p>
+<p>Ohne Faden wirkt radial keine Kraft, also gilt r̈ − rΩ² = 0. Mit r(0) = r₀ und ṙ(0) = u:</p>
+<div class="m">r(t) = r_0\cosh\Omega t + \frac{u}{\Omega}\sinh\Omega t</div>
+</details>
+<h3>G2 Schräg aufgesetzte Scheibe auf einer Welle (Euler-Gleichungen)</h3>
+<p>Quelle: Skript 3.4.4 (Euler-Gleichungen) · Vorlesung 18 (16.11.) · Übung Woche 10</p>
+<p>Eine dünne Scheibe (m, R) sitzt mit ihrem Schwerpunkt auf einer Welle. Ihre Symmetrieachse ist um den Winkel β gegen die Welle geneigt. Die Welle dreht sich mit konstantem ω und ist in zwei Lagern im Abstand a gelagert. Bestimme das Moment, das die Lager übertragen müssen, und die Lagerkräfte.</p>
+<details>
+<summary>Lösung G2</summary>
+<p>Körperfeste Hauptachsen: e₃′ = Symmetrieachse der Scheibe, e₁′ in der Ebene von Welle und e₃′. Mit I₃ = ½mR² und I₁ = ¼mR²:</p>
+<div class="m">\boldsymbol\omega = \omega\left(\sin\beta\,\boldsymbol e_1&#x27; + \cos\beta\,\boldsymbol e_3&#x27;\right),\qquad \boldsymbol H_S = \omega\left(I_1\sin\beta\,\boldsymbol e_1&#x27; + I_3\cos\beta\,\boldsymbol e_3&#x27;\right)</div>
+<p>Im körperfesten System ist H_S konstant, also gilt Ḣ_S = ω × H_S:</p>
+<div class="m">\boldsymbol M_S = \boldsymbol\omega\times\boldsymbol H_S = -\omega^2\sin\beta\cos\beta\,(I_3 - I_1)\,\boldsymbol e_2&#x27; \quad\Rightarrow\quad |\boldsymbol M_S| = \frac{1}{8}\,mR^2\omega^2\sin 2\beta</div>
+<p>Das Moment steht senkrecht zur Welle und läuft mit ihr um. Die Lager bilden damit ein Kräftepaar mit F = |M_S|/a, das umläuft und die Lager dynamisch belastet. Für β = 0 oder β = 90° verschwindet es (Welle ist Hauptachse).</p>
+</details>
+<h3>G3 Kreisel mit horizontaler Achse (stationäre Präzession)</h3>
+<p>Quelle: Skript 3.5 (Kreisel, Gyroskope) · Vorlesung 19 (18.11.) · Übung Woche 10 · Typ FS 2024 Aufgabe 3, FS 2025 Aufgabe 3, HS 2025 Aufgabe 3</p>
+<p>Eine dünne Scheibe (m, R) dreht sich mit ω um eine masselose horizontale Achse der Länge L. Die Achse ist am anderen Ende in einem Kugelgelenk O gelagert. Gravitation wirkt nach unten. Die Achse präzediert stationär mit Ω um die Vertikale e₂.</p>
+<ol>
+<li>Bestimme Ω als Funktion von ω.</li>
+<li>Bestimme die Kraft im Gelenk O.</li>
+</ol>
+<details>
+<summary>Lösung G3</summary>
+<p>Mitbewegte Basis: e_r entlang der Achse, e₂ vertikal. Drehimpuls um O (I₃ = ½mR², I₁ = ¼mR²):</p>
+<div class="m">\boldsymbol H_O = I_3\,\omega\,\boldsymbol e_r + \left(I_1 + mL^2\right)\Omega\,\boldsymbol e_2</div>
+<p>Nur e_r dreht sich mit Ω e₂. Daher ist Ḣ_O = Ω e₂ × H_O = I₃ωΩ (e₂ × e_r). Das Gewicht erzeugt um O das Moment mgL in derselben Richtung:</p>
+<div class="m">mgL = I_3\,\omega\,\Omega\quad\Rightarrow\quad \Omega = \frac{mgL}{I_3\,\omega} = \frac{2gL}{R^2\omega}</div>
+<p>Für die horizontale Achse ist das exakt, nicht nur die Kreiselnäherung. Gelenkkraft aus der LMB des Schwerpunkts auf seiner Kreisbahn: vertikal mg nach oben, horizontal mΩ²L zur Drehachse hin.</p>
+<p>Generalregel: Das Moment zeigt in die Richtung, in die sich der Drehimpulsvektor bewegt (M = Ω × H). Doppelt so schnelle Eigendrehung halbiert die Präzession.</p>
+</details>
+<h2 id="teil-h-lagrange-gleichungen-un">Teil H – Lagrange-Gleichungen und Stabilität</h2>
+<h3>H1 Perle auf rotierendem Ring</h3>
+<p>Quelle: Skript 4–4.2 (Lagrange-Gleichungen, Stabilität) · Vorlesung 20 (23.11.) · Übung Woche 11 · Typ HS 2023 Aufgabe 6</p>
+<p>Ein Kreisring (Radius R) dreht sich mit konstantem Ω um seinen vertikalen Durchmesser. Eine Perle der Masse m gleitet reibungsfrei auf dem Ring. θ ist der Winkel der Perle gegenüber dem tiefsten Punkt.</p>
+<ol>
+<li>Stelle die Lagrange-Funktion auf und leite die Bewegungsgleichung her.</li>
+<li>Bestimme alle Gleichgewichtslagen und ihre Stabilität.</li>
+<li>Bestimme die Kreisfrequenz kleiner Schwingungen um die stabilen Lagen.</li>
+</ol>
+<details>
+<summary>Lösung H1</summary>
+<p>Geschwindigkeit der Perle: Rθ̇ entlang des Rings und RΩ sin θ senkrecht dazu.</p>
+<div class="m">\mathcal L = T - V = \frac{1}{2}mR^2\left(\dot\theta^2 + \Omega^2\sin^2\theta\right) + mgR\cos\theta</div>
+<div class="m">mR^2\ddot\theta - mR^2\Omega^2\sin\theta\cos\theta + mgR\sin\theta = 0\quad\Leftrightarrow\quad \ddot\theta = \sin\theta\left(\Omega^2\cos\theta - \frac{g}{R}\right)</div>
+<p>Gleichgewichte: θ = 0, θ = π und, falls Ω² &gt; g/R, zusätzlich</p>
+<div class="m">\cos\theta^* = \frac{g}{R\Omega^2}</div>
+<p>Stabilität durch Linearisieren (oder über das effektive Potential V_eff = −mgR cos θ − ½mR²Ω² sin² θ):</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Lage</th>
+<th>Linearisierte Gleichung</th>
+<th>stabil, wenn</th>
+<th>ω² kleiner Schwingungen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>θ = 0</td>
+<td>ε̈ + (g/R − Ω²) ε = 0</td>
+<td>Ω² &lt; g/R</td>
+<td>g/R − Ω²</td>
+</tr>
+<tr>
+<td>θ = π</td>
+<td>ε̈ − (g/R + Ω²) ε = 0</td>
+<td>nie</td>
+<td>–</td>
+</tr>
+<tr>
+<td>θ = θ*</td>
+<td>ε̈ + Ω² sin²θ* ε = 0</td>
+<td>immer, wenn sie existiert</td>
+<td>Ω² − g²/(R²Ω²)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Bei Ω² = g/R wechselt die Stabilität vom tiefsten Punkt auf die beiden seitlichen Lagen (Verzweigung). Achtung: Wegen der erzwungenen Rotation ist T + V nicht erhalten, wohl aber die Jacobi-Grösse.</p>
+</details>
+<h3>H2 Klotz auf beweglichem Keil</h3>
+<p>Quelle: Skript 4.1 (Lagrange-Gleichungen) und 2.2 (Impulserhaltung) · Vorlesung 20 (23.11.) · Übung Woche 11 · Typ HS 2025 Aufgabe 5</p>
+<p>Ein Massenpunkt m gleitet reibungsfrei auf einem Keil der Masse 3m mit Neigung α = π/6. Der Keil gleitet reibungsfrei auf dem Boden. y ist die horizontale Verschiebung des Keils, x der Weg des Massenpunkts entlang der Schräge relativ zum Keil. Start aus der Ruhe auf der Höhe h.</p>
+<ol>
+<li>Leite die Bewegungsgleichungen her und bestimme ẍ und ÿ.</li>
+<li>Wie schnell ist der Keil, wenn der Massenpunkt den Boden erreicht?</li>
+</ol>
+<details>
+<summary>Lösung H2</summary>
+<p>Geschwindigkeit des Massenpunkts: (ẏ + ẋ cos α) e₁ − ẋ sin α e₂.</p>
+<div class="m">T = \frac{3m}{2}\dot y^2 + \frac{m}{2}\left(\dot y^2 + \dot x^2 + 2\dot x\dot y\cos\alpha\right),\qquad V = -mg\,x\sin\alpha</div>
+<div class="m">x:\ \ddot x + \ddot y\cos\alpha = g\sin\alpha,\qquad y:\ 4\ddot y + \ddot x\cos\alpha = 0</div>
+<div class="m">\ddot x = \frac{4g\sin\alpha}{4-\cos^2\alpha} = \frac{8}{13}\,g,\qquad \ddot y = -\frac{\cos\alpha}{4}\,\ddot x = -\frac{\sqrt3}{13}\,g</div>
+<p>Der Massenpunkt legt bis zum Boden x = h/sin α = 2h zurück. Damit ist ẋ² = 2·(8g/13)·2h = 32gh/13 und</p>
+<div class="m">\dot y = -\frac{\sqrt3}{8}\,\dot x = -\sqrt{\frac{3gh}{26}}</div>
+<p>Das stimmt mit der Musterlösung HS 2025 überein, die horizontale Impulserhaltung (4ẏ + ẋ cos α = 0) und Energieerhaltung nutzt. Die y-Gleichung ist genau diese Impulserhaltung, weil y zyklisch ist.</p>
+</details>
+<h3>H3 Invertiertes Pendel mit Feder</h3>
+<p>Quelle: Skript 4.2 (Stabilität, Energiekriterium) · Vorlesungen 20–21 (23.11., 27.11.) · Übung Woche 11 · Typ HS 2023 Aufgabe 4</p>
+<p>Ein homogener Stab (m, L) ist am unteren Ende gelenkig gelagert und steht senkrecht nach oben. Am oberen Ende hält ihn eine horizontale Feder (Steifigkeit k), die in der senkrechten Lage entspannt ist und horizontal bleibt. φ ist der Winkel zur Vertikalen.</p>
+<ol>
+<li>Für welche k ist die senkrechte Lage stabil?</li>
+<li>Bestimme die Eigenkreisfrequenz kleiner Schwingungen.</li>
+</ol>
+<details>
+<summary>Lösung H3</summary>
+<div class="m">V(\varphi) = mg\,\frac{L}{2}\cos\varphi + \frac{1}{2}k\,(L\sin\varphi)^2</div>
+<p>V′(0) = 0, also ist φ = 0 eine Gleichgewichtslage. Stabil, wenn V″(0) &gt; 0:</p>
+<div class="m">V&#x27;&#x27;(0) = kL^2 - \frac{mgL}{2} &gt; 0\quad\Rightarrow\quad k &gt; \frac{mg}{2L}</div>
+<p>Mit I_O = ⅓mL² und ω² = V″(0)/I_O:</p>
+<div class="m">\omega^2 = \frac{kL^2 - \frac{1}{2}mgL}{\frac{1}{3}mL^2} = \frac{3k}{m} - \frac{3g}{2L}</div>
+<p>Genau an der Stabilitätsgrenze wird ω = 0.</p>
+</details>
+<h2 id="teil-i-schwingungen-mit-einem">Teil I – Schwingungen mit einem Freiheitsgrad</h2>
+<h3>I1 Rollende Scheibe mit Feder und Dämpfer</h3>
+<p>Quelle: Skript 4.3.1–4.3.2 (freie, gedämpfte Schwingungen) · Vorlesung 21 (27.11.) · Übung Woche 12 · Typ HS 2025 Aufgabe 2.2</p>
+<p>Eine homogene Scheibe (m, R) rollt ohne Schlupf auf horizontalem Boden. Ihr Mittelpunkt ist über eine Feder k und einen Dämpfer c mit einer Wand verbunden. x ist die Verschiebung des Mittelpunkts aus der entspannten Lage.</p>
+<ol>
+<li>Bestimme Bewegungsgleichung, Eigenkreisfrequenz ω₀ und Dämpfungsgrad D.</li>
+<li>Für welches c ist die Dämpfung kritisch?</li>
+<li>Die Feder greift statt am Mittelpunkt am obersten Punkt der Scheibe an. Wie ändert sich ω₀?</li>
+</ol>
+<details>
+<summary>Lösung I1</summary>
+<p>Kinetische Energie mit ω = ẋ/R: T = ½mẋ² + ½·½mR²·ẋ²/R² = ¾ mẋ². Lagrange mit Q^nc = −cẋ:</p>
+<div class="m">\frac{3}{2}m\ddot x + c\dot x + kx = 0,\qquad \omega_0 = \sqrt{\frac{2k}{3m}},\qquad \delta = \frac{c}{3m},\qquad D = \frac{\delta}{\omega_0} = \frac{c}{\sqrt{6km}}</div>
+<p>Kritische Dämpfung bei D = 1: c_krit = √(6km). Für D &lt; 1 gilt x(t) = e^(−δt)·(A cos ω_d t + B sin ω_d t) mit ω_d = ω₀√(1 − D²).</p>
+<p>Teil 3: Der oberste Punkt bewegt sich um 2x (Momentanpol im Kontaktpunkt). Also ist V = ½k(2x)², die Ersatzsteifigkeit ist 4k:</p>
+<div class="m">\omega_0 = \sqrt{\frac{8k}{3m}}</div>
+<p>Das ist der Mechanismus hinter dem Faktor 4 in HS 2025 (Feder am Scheibenumfang: V enthält k(2Rθ − y)²).</p>
+</details>
+<h3>I2 Fusspunkterregung über eine Feder</h3>
+<p>Quelle: Skript 4.3.3 (erzwungene Schwingungen) · Vorlesung 22 (30.11.) · Übung Woche 12 · Typ HS 2025 Aufgabe 2.4</p>
+<p>Ein Klotz m ist mit einer Feder k an einer festen Wand befestigt und mit einer zweiten Feder k an einem Punkt, dessen Lage y(t) = A cos Ωt vorgegeben ist. Ein Dämpfer c verbindet den Klotz mit der Wand.</p>
+<ol>
+<li>Bestimme die Bewegungsgleichung in Normalform und die stationäre Amplitude.</li>
+<li>Ohne Dämpfung: Bei welchen Ω schwingt der Klotz mit derselben Amplitude A wie der Fusspunkt? Wann in Phase, wann gegenphasig?</li>
+<li>Mit Dämpfung D: Wie gross ist die Amplitude bei η = 1?</li>
+</ol>
+<details>
+<summary>Lösung I2</summary>
+<div class="m">m\ddot x + c\dot x + 2kx = kA\cos\Omega t\quad\Rightarrow\quad \ddot x + 2\delta\dot x + \omega_0^2 x = \hat f\cos\Omega t</div>
+<p>mit ω₀² = 2k/m, δ = c/(2m), f̂ = kA/m. Stationäre Lösung x_p = X cos(Ωt − ψ):</p>
+<div class="m">X = \frac{\hat f}{\omega_0^2}\,V(\eta) = \frac{A}{2}\,\frac{1}{\sqrt{(1-\eta^2)^2 + 4D^2\eta^2}},\qquad \tan\psi = \frac{2D\eta}{1-\eta^2}</div>
+<p>Teil 2: X = A verlangt V = 2, also |1 − η²| = ½:</p>
+<div class="m">\eta^2 = \frac{1}{2}\ \Rightarrow\ \Omega = \sqrt{\frac{k}{m}}\ \text{(in Phase)},\qquad \eta^2 = \frac{3}{2}\ \Rightarrow\ \Omega = \sqrt{\frac{3k}{m}}\ \text{(gegenphasig)}</div>
+<p>Teil 3: V(1) = 1/(2D), also X = A/(4D). Das Maximum von V liegt bei η = √(1 − 2D²) und beträgt 1/(2D√(1 − D²)).</p>
+</details>
+<h3>I3 Ersatzfedern aus elastischen Bauteilen</h3>
+<p>Quelle: Skript 5.1 (Ersatzfedermodelle) · Vorlesung 25 (09.12.) · Übung Woche 13 · Typ HS 2025 Aufgabe 2 (Kragbalken 3EI/L³), FS 2025 Aufgabe 1 (Stab EA/L)</p>
+<p>Eine Masse m hängt über eine Feder k am freien Ende eines horizontalen Kragbalkens (Biegesteifigkeit EI, Länge L, masselos).</p>
+<ol>
+<li>Bestimme die Ersatzsteifigkeit und die Eigenkreisfrequenz.</li>
+<li>Wie ändert sich das Ergebnis, wenn die Masse direkt am Balkenende sitzt und die Feder k sie zusätzlich mit dem Boden verbindet?</li>
+<li>Zeige: ω₀ = √(g/x_st), wobei x_st die statische Absenkung durch das Gewicht ist.</li>
+</ol>
+<details>
+<summary>Lösung I3</summary>
+<p>Kragbalken mit Einzellast am Ende: w = FL³/(3EI), also k_B = 3EI/L³ (Stab unter Längskraft: k = EA/L).</p>
+<p>Teil 1: Balken und Feder tragen dieselbe Kraft, die Wege addieren sich (Reihenschaltung):</p>
+<div class="m">k_{\mathrm{ers}} = \left(\frac{L^3}{3EI} + \frac{1}{k}\right)^{-1},\qquad \omega_0 = \sqrt{\frac{k_{\mathrm{ers}}}{m}}</div>
+<p>Teil 2: Beide erfahren denselben Weg, die Kräfte addieren sich (Parallelschaltung): k_ers = 3EI/L³ + k.</p>
+<p>Teil 3: Im Gleichgewicht gilt k_ers x_st = mg. Also ist k_ers/m = g/x_st. Das Gewicht verschiebt nur die Ruhelage, nicht die Frequenz.</p>
+</details>
+<h2 id="teil-j-schwingungen-mit-mehrer">Teil J – Schwingungen mit mehreren Freiheitsgraden</h2>
+<h3>J1 Zwei Massen, drei Federn, Tilgung</h3>
+<p>Quelle: Skript 4.4.1–4.4.3 (Eigenfrequenzen, Eigenformen, erzwungene Schwingungen) · Vorlesungen 23–24 (02.12., 07.12.) · Übung Woche 13 · Typ HS 2025 Aufgabe 2.3, FS 2026 Aufgabe 2</p>
+<p>Zwei Klötze der Masse m sind hintereinander zwischen zwei Wänden angeordnet: Wand – k – m – k – m – k – Wand. x₁, x₂ sind die Verschiebungen.</p>
+<ol>
+<li>Stelle M und K auf. Bestimme Eigenkreisfrequenzen und Eigenformen.</li>
+<li>Auf Masse 1 wirkt F cos Ωt. Bei welcher Frequenz bleibt Masse 1 in Ruhe?</li>
+</ol>
+<details>
+<summary>Lösung J1</summary>
+<div class="m">\boldsymbol M = \begin{pmatrix} m &amp; 0\\ 0 &amp; m\end{pmatrix},\qquad \boldsymbol K = \begin{pmatrix} 2k &amp; -k\\ -k &amp; 2k\end{pmatrix}</div>
+<div class="m">\det\left(\boldsymbol K - \omega^2\boldsymbol M\right) = (2k - m\omega^2)^2 - k^2 = 0\quad\Rightarrow\quad \omega_1^2 = \frac{k}{m},\qquad \omega_2^2 = \frac{3k}{m}</div>
+<p>Eigenformen: v₁ = (1, 1) (gleichphasig, die mittlere Feder bleibt ungedehnt), v₂ = (1, −1) (gegenphasig). Kontrolle: v₁ᵀ M v₂ = 0.</p>
+<p>Teil 2: Ansatz x = X cos Ωt:</p>
+<div class="m">\begin{pmatrix} 2k - m\Omega^2 &amp; -k\\ -k &amp; 2k - m\Omega^2\end{pmatrix}\begin{pmatrix} X_1\\ X_2\end{pmatrix} = \begin{pmatrix} F\\ 0\end{pmatrix}\quad\Rightarrow\quad X_1 = \frac{(2k - m\Omega^2)\,F}{\det}</div>
+<p>X₁ = 0 für Ω² = 2k/m (Tilgung, Antiresonanz). Dann ist X₂ = −F/k: Masse 2 hält mit ihrer Feder der Kraft F genau das Gleichgewicht.</p>
+</details>
+<h3>J2 Wagen mit Pendel (Starrkörpermode)</h3>
+<p>Quelle: Skript 4.4 und 4.1 · Vorlesungen 20 und 23 (23.11., 02.12.) · Übung Woche 12–13 · Typ HS 2025 Aufgabe 2.1 (e)</p>
+<p>Ein Wagen der Masse m rollt reibungsfrei horizontal. An ihm hängt ein mathematisches Pendel (Masse m, Länge l). Koordinaten: x (Wagen), φ (Pendelwinkel).</p>
+<ol>
+<li>Linearisiere die Bewegungsgleichungen für kleine φ und gib M und K an.</li>
+<li>Bestimme die Eigenkreisfrequenzen und die Eigenformen. Erkläre die Null-Eigenfrequenz.</li>
+</ol>
+<details>
+<summary>Lösung J2</summary>
+<p>Geschwindigkeit des Pendelkörpers: (ẋ + lφ̇ cos φ) e₁ + lφ̇ sin φ e₂. Linearisiert:</p>
+<div class="m">T = \frac{1}{2}\,2m\dot x^2 + ml\,\dot x\dot\varphi + \frac{1}{2}ml^2\dot\varphi^2,\qquad V \approx \frac{1}{2}mgl\,\varphi^2</div>
+<div class="m">\boldsymbol M = \begin{pmatrix} 2m &amp; ml\\ ml &amp; ml^2\end{pmatrix},\qquad \boldsymbol K = \begin{pmatrix} 0 &amp; 0\\ 0 &amp; mgl\end{pmatrix}</div>
+<div class="m">\det\left(\boldsymbol K - \omega^2\boldsymbol M\right) = m^2l\,\omega^2\left(l\,\omega^2 - 2g\right) = 0\quad\Rightarrow\quad \omega_1 = 0,\qquad \omega_2 = \sqrt{\frac{2g}{l}}</div>
+<p>Eigenformen: für ω₁ = 0 ist (X, Φ) = (1, 0), eine reine Translation ohne Rückstellkraft. Der horizontale Impuls ist erhalten, deshalb gibt es diese Starrkörpermode. Für ω₂ folgt aus der ersten Zeile X = −lΦ/2: Der Wagen schwingt gegen das Pendel, der Schwerpunkt bleibt in Ruhe.</p>
+</details>
+<h2 id="teil-k-wellen-und-schwingungen">Teil K – Wellen und Schwingungen in Stäben</h2>
+<h3>K1 Einseitig eingespannter Stab: exakt und Ersatzmodell</h3>
+<p>Quelle: Skript 5.2–5.3.2 (lokale LMB, Wellengleichung, Eigenformen) · Vorlesung am 14.12. (Folien zu Vorlesung 25 ff.) · Übung Woche 14 · Typ HS 2023 Aufgabe 2 (elastische Stäbe mit Dichte ρ)</p>
+<p>Ein Stab (Länge L, Querschnitt A, E-Modul E, Dichte ρ) ist bei x = 0 fest eingespannt und bei x = L frei. u(x, t) ist die Längsverschiebung.</p>
+<ol>
+<li>Leite aus der lokalen Impulsbilanz die Wellengleichung her.</li>
+<li>Bestimme die Eigenkreisfrequenzen und Eigenformen.</li>
+<li>Schätze die erste Eigenfrequenz mit einem 1-Freiheitsgrad-Modell (lineare Verschiebungsform) und vergleiche.</li>
+</ol>
+<details>
+<summary>Lösung K1</summary>
+<p>Lokale LMB am Stabelement mit N = EA·∂u/∂x:</p>
+<div class="m">\rho A\,\frac{\partial^2 u}{\partial t^2} = \frac{\partial N}{\partial x}\quad\Rightarrow\quad \frac{\partial^2 u}{\partial t^2} = c^2\,\frac{\partial^2 u}{\partial x^2},\qquad c = \sqrt{\frac{E}{\rho}}</div>
+<p>Separationsansatz u = U(x) cos ωt mit U = a sin κx + b cos κx und κ = ω/c. Randbedingungen: U(0) = 0 ergibt b = 0. Freies Ende N(L) = 0, also U′(L) = 0, ergibt cos κL = 0:</p>
+<div class="m">\omega_n = \frac{(2n-1)\,\pi\,c}{2L},\qquad U_n(x) = \sin\frac{(2n-1)\,\pi x}{2L},\qquad n = 1, 2, \dots</div>
+<p>Zum Vergleich: beidseitig eingespannt oder beidseitig frei gilt ω_n = nπc/L (beidseitig frei zusätzlich ω₀ = 0).</p>
+<p>Ersatzmodell mit u = U(t)·x/L: Steifigkeit k = EA/L, kinetische Energie</p>
+<div class="m">T = \frac{1}{2}\int_0^L \rho A\left(\dot U\,\frac{x}{L}\right)^2\mathrm dx = \frac{1}{2}\,\frac{\rho A L}{3}\,\dot U^2\quad\Rightarrow\quad \omega_1 \approx \sqrt{\frac{EA/L}{\rho AL/3}} = \sqrt3\,\frac{c}{L}</div>
+<p>√3 ≈ 1,73 gegenüber exakt π/2 ≈ 1,57: Das Ersatzmodell liegt etwa 10 % zu hoch. Eine angenommene Form überschätzt die tiefste Eigenfrequenz immer. Mit einer Endmasse M wird daraus ω ≈ √(EA/(L(M + ρAL/3))).</p>
+</details>
+<h2 id="teil-q-moodle-quiz-14-ersatzfe">Teil Q – Moodle-Quiz 14: Ersatzfedern und Stabschwingungen</h2>
+<p>Die folgenden 9 Aufgaben stammen aus dem Moodle-Quiz 14 (Screenshots vom 17.12.2026, je ungelöst und gelöst). Thema: Skript 5.1 (Ersatzfedermodelle) und 5.2–5.3 (Schwingungen in Stäben) · Vorlesung 25 (09.12.) und 14.12. · Übungen Woche 13–14. Lösungen, die das Quiz als richtig bestätigt hat, sind mit „Quiz bestätigt“ markiert. Die Abbildungen sind aus den Screenshots ausgeschnitten und auf ein einheitliches Format gebracht.</p>
+<h3>Q1 Ersatzsteifigkeiten zuordnen</h3>
+<p>Label: Ersatzfedern · Skript 5.1 · Vorlesung 25 (09.12.) · Übung Woche 13</p>
+<p>Ordne jeder Ersatzsteifigkeit eines homogenen, prismatischen, masselosen, linear-elastischen Bauteils der Länge L den passenden Lastfall zu: k_eff = EA/L, k_eff = 3EI/L³, k_eff = GJ/L. Zur Auswahl stehen: axial belasteter, einseitig fester Stab; Euler-Bernoulli-Kragbalken mit Querkraft am freien Ende; einseitig eingespannte Torsionswelle mit Endmoment.</p>
+<details>
+<summary>Lösung Q1</summary>
+<p>Quiz bestätigt. Aus der statischen Last-Verformungs-Beziehung folgt jeweils k_eff = Last/Verformung in der gewählten Koordinate:</p>
+<div class="m">\Delta L = \frac{FL}{EA}\ \Rightarrow\ k_{\mathrm{eff}} = \frac{EA}{L},\qquad w = \frac{FL^3}{3EI}\ \Rightarrow\ k_{\mathrm{eff}} = \frac{3EI}{L^3},\qquad \Delta\theta = \frac{ML}{GJ}\ \Rightarrow\ k_{\mathrm{eff}} = \frac{GJ}{L}</div>
+<p>EA/L gehört zum axial belasteten Stab, 3EI/L³ zum Kragbalken mit Endquerkraft, GJ/L zur Torsionswelle. Die Torsionssteifigkeit ist ein Moment pro Drehwinkel, keine Kraft pro Weg.</p>
+</details>
+<h3>Q2 Zwei Torsionswellen mit Zahnradstufe</h3>
+<p>Label: Ersatzfedern, Getriebeübersetzung · Skript 5.1 · Vorlesung 25 (09.12.) · Übung Woche 13</p>
+<p>Zwei masselose Wellen mit gleicher Torsionssteifigkeit GJ haben die Längen L₁ und L₂. Welle 1 verbindet die Zahnräder D₁ und D₂ (Radius R₁, Trägheitsmoment I₁), Welle 2 die Zahnräder D₃ und D₄ (Radius R₂, Trägheitsmoment I₂). D₂ und D₃ kämmen. Starre Zahnräder, kleine Drehungen, Abrollen ohne Schlupf. Unter welcher Bedingung lässt sich das System als Ersatz-Masse-Feder-System in einer gemeinsamen Koordinate darstellen?</p>
+<figure><img src="img/q14-1-2-getriebe.png" alt="Zwei Torsionswellen, gekoppelt über die Zahnräder D2 und D3" loading="lazy" width="1000" height="760"></figure>
+
+<p>(a) nur bei gleich langen Wellen · (b) nur bei gleichen Trägheitsmomenten aller Zahnräder · (c) nur bei gleichen Radien · (d) das System lässt sich allgemein in ein Ersatz-Masse-Feder-System überführen · (e) keine der Aussagen trifft zu</p>
+<details>
+<summary>Lösung Q2</summary>
+<p>Quiz bestätigt: (d). Die Übersetzung verändert nur, wie Trägheiten und Steifigkeiten auf die gewählte Koordinate umgerechnet werden. Aus dem Abrollen R₁θ₂ = −R₂θ₃ folgt θ₃ = −(R₁/R₂)θ₂. Bezogen auf die Drehung von Welle 1 gilt deshalb</p>
+<div class="m">I_2^{\mathrm{ref}} = \left(\frac{R_1}{R_2}\right)^2 I_2,\qquad k_2^{\mathrm{ref}} = \left(\frac{R_1}{R_2}\right)^2\frac{GJ}{L_2}</div>
+<p>Begründung über die Energie: ½I₂θ̇₃² = ½(R₁/R₂)²I₂θ̇₂², analog für die Federenergie.</p>
+</details>
+<h3>Q3 Getriebe mit freiem Wellenende</h3>
+<p>Label: Ersatzfedern, Getriebeübersetzung · Skript 5.1 · Vorlesung 25 (09.12.) · Übung Woche 13</p>
+<p>Wie Q2, aber das rechte Zahnrad D₄ fehlt. Das rechte Ende von Welle 2 ist frei und trägt keine Trägheit. Welches Ersatzschema (a) bis (e) beschreibt das dynamische System richtig? Dabei ist k_eq,1 = GJ/L₁ und k_eq,2 = GJ/L₂.</p>
+<figure><img src="img/q14-1-3-system-optionen.png" alt="Getriebe ohne D4 und die fünf Ersatzschemata a bis e" loading="lazy" width="1000" height="760"></figure>
+
+<details>
+<summary>Lösung Q3</summary>
+<p>Quiz bestätigt: (a). I₁ ist über k_eq,1 mit der Ersatzträgheit I₁ + (R₁/R₂)²I₂ verbunden (D₂ und das auf Welle 1 umgerechnete D₃). Von dort führt k_eq,2 zu einem freien Ende.</p>
+<p>Das freie, masselose Ende von Welle 2 überträgt kein Moment. Die Feder k_eq,2 bleibt deshalb immer ungespannt und beeinflusst die Dynamik nicht. Das System hat effektiv 2 Freiheitsgrade mit einer Null-Eigenfrequenz, weil es nirgends festgehalten ist.</p>
+</details>
+<h3>Q4 Starrer Hebel mit Wegfeder und Drehfeder</h3>
+<p>Label: Ersatzfedern, Federn bezogen auf eine Koordinate · Skript 5.1 und 4.3 · Vorlesungen 21 und 25 (27.11., 09.12.) · Übung Woche 12–13</p>
+<p>Ein starrer, masseloser Stab BA der Länge ℓ ist in B gelagert und bewegt sich in der horizontalen Ebene. In A sitzt ein Massenpunkt m. Im Punkt C mit BC = a greift eine Feder k in Richtung e₂ an, in B wirkt eine Drehfeder k_φ. Kleine Schwingungen mit φ(t) als Drehwinkel und x(t) = ℓφ(t) als Verschiebung von A.</p>
+<figure><img src="img/q14-1-4-stab.png" alt="Starrer Stab mit Masse m in A, Feder k in C und Drehfeder k_phi in B" loading="lazy" width="1000" height="760"></figure>
+
+<ol>
+<li>Welches Schema (a) bis (d) ist das Ersatzsystem für x(t)?</li>
+<li>Bestimme die Ersatzsteifigkeit k_eq.</li>
+<li>Bestimme die Eigenkreisfrequenz ω₀.</li>
+</ol>
+<figure><img src="img/q14-1-4-optionen.png" alt="Ersatzschemata a bis d für Q4" loading="lazy" width="1000" height="760"></figure>
+
+<details>
+<summary>Lösung Q4</summary>
+<p>Quiz bestätigt: (b), beide Federn parallel. Potentielle Energie mit φ = x/ℓ und dem Federweg aφ in C:</p>
+<div class="m">V = \frac{1}{2}k_\varphi\varphi^2 + \frac{1}{2}k\,(a\varphi)^2 = \frac{1}{2}\left(\frac{k_\varphi}{\ell^2} + k\,\frac{a^2}{\ell^2}\right)x^2</div>
+<div class="m">k_{\mathrm{eq}} = \frac{k_\varphi + k a^2}{\ell^2},\qquad \omega_0 = \sqrt{\frac{k_\varphi + k a^2}{m\,\ell^2}}</div>
+<p>Beide Anteile hängen an derselben Koordinate x, also addieren sie sich (parallel).</p>
+</details>
+<h3>Q5 Flaschenzug mit elastischem Stab</h3>
+<p>Label: Ersatzfedern, Seilkinematik · Skript 5.1 · Vorlesung 25 (09.12.) · Übung Woche 13</p>
+<p>Eine Last M hängt fest an einer masselosen losen Rolle. Ein undehnbares Seil ist an der Decke befestigt, läuft um die lose Rolle, über eine feste Rolle und endet am oberen Ende eines senkrechten, masselosen elastischen Stabs (Länge L, Querschnitt A, E-Modul E), der unten am Boden fest ist. Das Seil bleibt immer gespannt. x(t) ist die Verschiebung der Last nach unten, u(t) die Verschiebung des Stabendes nach oben.</p>
+<figure><img src="img/q14-1-5-flaschenzug.png" alt="Flaschenzug: Last M an loser Rolle, Seil über feste Rolle zum elastischen Stab" loading="lazy" width="1000" height="760"></figure>
+
+<ol>
+<li>Welche kinematische Beziehung folgt aus der Undehnbarkeit des Seils? Auswahl: u = x/2, u = x, u = 2x, u = 4x.</li>
+<li>Welches Ersatzsystem (a) bis (d) gilt für x(t)?</li>
+<li>Bestimme k_eq.</li>
+<li>Bestimme ω₀.</li>
+</ol>
+<figure><img src="img/q14-1-5-optionen.png" alt="Ersatzsysteme a bis d für Q5" loading="lazy" width="1000" height="760"></figure>
+
+<details>
+<summary>Lösung Q5</summary>
+<p>Teil 1: Senkt sich die lose Rolle um x, werden beide Seilstücke an ihr um x länger. Das Seilende am Stab muss sich deshalb um 2x nach oben bewegen:</p>
+<div class="m">u(t) = 2\,x(t)</div>
+<p>Teil 2 bis 4 (Quiz bestätigt: (c), k_eq = 4EA/L, ω₀ = 2√(EA/(ML))): Der Stab ist eine Feder EA/L in der Koordinate u. Umgerechnet auf x:</p>
+<div class="m">V = \frac{1}{2}\,\frac{EA}{L}\,u^2 = \frac{1}{2}\,\frac{4EA}{L}\,x^2\quad\Rightarrow\quad k_{\mathrm{eq}} = \frac{4EA}{L},\qquad \omega_0 = \sqrt{\frac{4EA}{ML}} = 2\sqrt{\frac{EA}{ML}}</div>
+<p>Faustregel: Eine Übersetzung n zwischen Feder- und Massenkoordinate (u = n·x) geht als n² in die Ersatzsteifigkeit ein.</p>
+</details>
+<h3>Q6 Kasten an vier Kragbalken mit Dämpfer</h3>
+<p>Label: Ersatzfedern, gedämpfte Schwingung · Skript 5.1 und 4.3.2 · Vorlesungen 21 und 25 (27.11., 09.12.) · Übung Woche 12–13</p>
+<p>Ein starrer Kasten der Masse M ist an vier gleichen, langen, schlanken, masselosen Euler-Bernoulli-Kragbalken befestigt (Länge L, E-Modul E, Flächenträgheitsmoment I). Jeder Balken ist an der Wand eingespannt und am Kasten gelenkig angeschlossen, überträgt dort also kein Moment. Ein Dämpfer c dämpft die Verschiebung x(t). Gegeben: E, I, L, M, c &gt; 0 mit c²L³ &lt; 48MEI (unterkritisch).</p>
+<figure><img src="img/q14-2-kasten.png" alt="Kasten M zwischen vier Kragbalken mit Dämpfer c" loading="lazy" width="1000" height="760"></figure>
+
+<ol>
+<li>Wie gross ist die Ersatzsteifigkeit eines Balkens am Ende? Auswahl: 3EI/L³, EA/L, GJ/L.</li>
+<li>Ergänze: Bei Federn in Reihe muss man … , bei Federn parallel muss man … , um die Ersatzsteifigkeit zu erhalten.</li>
+<li>Welches Schema (a) bis (d) ist mechanisch gleichwertig (alle Lager bilden denselben Bodenknoten)?</li>
+<li>Bestimme die Gesamtsteifigkeit k_tot.</li>
+<li>Bestimme die gedämpfte Eigenkreisfrequenz ω_d.</li>
+</ol>
+<figure><img src="img/q14-2-optionen.png" alt="Ersatzschemata a bis d für Q6" loading="lazy" width="1000" height="760"></figure>
+
+<details>
+<summary>Lösung Q6</summary>
+<p>Quiz bestätigt, alle Teile:
+1. k_eff = 3EI/L³ (Gelenk am Kasten, also Kragbalken mit reiner Endquerkraft).
+2. In Reihe: die Kehrwerte addieren und davon den Kehrwert nehmen. Parallel: die Steifigkeiten addieren.
+3. (a): Alle vier Balkenfedern und der Dämpfer wirken parallel zwischen M und Boden, weil alle dieselbe Verschiebung x erfahren.</p>
+<div class="m">k_{\mathrm{tot}} = 4\cdot\frac{3EI}{L^3} = \frac{12EI}{L^3}</div>
+<p>Aus M ẍ + c ẋ + k_tot x = 0 mit δ = c/(2M):</p>
+<div class="m">\omega_d = \sqrt{\omega_0^2 - \delta^2} = \sqrt{\frac{12EI}{ML^3} - \left(\frac{c}{2M}\right)^2}</div>
+<p>Die Bedingung c²L³ &lt; 48MEI ist genau ω₀² &gt; δ², also D &lt; 1.</p>
+</details>
+<h3>Q7 Eigenformen eines frei-freien Stabs</h3>
+<p>Label: Wellen in Stäben, Eigenformen · Skript 5.3 · Vorlesung am 14.12. · Übung Woche 14</p>
+<p>Ein homogener, schlanker Stab der Länge L ist an beiden Enden frei. Welches Bild zeigt die ersten drei axialen Eigenformen û(x) nach steigender Eigenfrequenz? Die Starrkörpertranslation mit Frequenz null zählt als n = 0.</p>
+<figure><img src="img/q14-3-1-frei-frei.png" alt="Fünf Kandidaten a bis e für die Eigenformen n = 0, 1, 2 des frei-freien Stabs" loading="lazy" width="1000" height="760"></figure>
+
+<details>
+<summary>Lösung Q7</summary>
+<p>(a). Das Quiz zeigt hier keine Rückmeldung. Die Lösung folgt aus den Randbedingungen. Ansatz û(x) = B₁ cos(ωx/c) + B₂ sin(ωx/c) mit c = √(E/ρ). Freie Enden heissen N = EA û′ = 0 bei x = 0 und x = L:</p>
+<div class="m">\hat u&#x27;(0) = 0\ \Rightarrow\ B_2 = 0,\qquad \hat u&#x27;(L) = 0\ \Rightarrow\ \sin\frac{\omega L}{c} = 0\ \Rightarrow\ \omega_n = \frac{n\pi c}{L},\quad \hat u_n = \cos\frac{n\pi x}{L}</div>
+<p>n = 0 ist die Konstante (Starrkörpermode), n = 1 läuft einmal von +1 auf −1, n = 2 hat bei x/L = 0,5 ein Minimum und endet wieder bei +1. Alle Formen haben an beiden Enden die Steigung null. Das passt nur zu (a).</p>
+</details>
+<h3>Q8 Eigenformen eines fest-festen Stabs</h3>
+<p>Label: Wellen in Stäben, Eigenformen · Skript 5.3 · Vorlesung am 14.12. · Übung Woche 14</p>
+<p>Ein homogener, schlanker Stab der Länge L ist an beiden Enden axial fest. Welches Bild zeigt die ersten drei Eigenformen n = 1, 2, 3 (ungleich null)?</p>
+<figure><img src="img/q14-3-2-fest-fest.png" alt="Fünf Kandidaten a bis e für die Eigenformen n = 1, 2, 3 des fest-festen Stabs" loading="lazy" width="1000" height="760"></figure>
+
+<details>
+<summary>Lösung Q8</summary>
+<p>Quiz bestätigt: (b). Feste Enden heissen û(0) = û(L) = 0:</p>
+<div class="m">\hat u_n(x) = \sin\frac{n\pi x}{L},\qquad \omega_n = \frac{n\pi c}{L},\qquad n = 1, 2, 3, \dots</div>
+<p>n = 1 ist ein halber Sinusbogen, n = 2 ein ganzer, n = 3 anderthalb, alle mit Nullstellen an beiden Enden. (e) zeigt die Beträge bzw. Quadrate und ist deshalb falsch.</p>
+</details>
+<h3>Q9 Gleiche Grundfrequenz von Längs- und Torsionsschwingung</h3>
+<p>Label: Wellen in Stäben, Torsion · Skript 5.3 · Vorlesung am 14.12. · Übung Woche 14</p>
+<p>Ein Stab der Länge L₁ = 1,029 m und eine Kreiswelle der Länge L₂ sind aus demselben homogenen, isotropen Material: E = 210 GPa, G = 82,017 GPa, gleiche Dichte ρ. Beide sind an einem Ende fest und am anderen frei. Der Stab schwingt längs, die Welle in Saint-Venant-Torsion. Für die Kreiswelle ist die Torsionskonstante gleich dem polaren Flächenträgheitsmoment. Bestimme L₂ so, dass beide dieselbe Grundfrequenz haben (in Metern, auf 1 % genau).</p>
+<figure><img src="img/q14-4-stab-welle.png" alt="Längs schwingender Stab (L1) und Torsionswelle (L2), beide links frei und rechts eingespannt" loading="lazy" width="1000" height="760"></figure>
+
+<details>
+<summary>Lösung Q9</summary>
+<p>Quiz bestätigt: L₂ = 0,643 m. Fest-frei gilt für beide Fälle ω₁ = πc/(2L), mit der Längswellengeschwindigkeit √(E/ρ) beim Stab und der Torsionswellengeschwindigkeit √(G/ρ) bei der Kreiswelle (weil J = I_p, kürzt sich der Querschnitt heraus):</p>
+<div class="m">\frac{\pi}{2L_1}\sqrt{\frac{E}{\rho}} = \frac{\pi}{2L_2}\sqrt{\frac{G}{\rho}}\quad\Rightarrow\quad L_2 = L_1\sqrt{\frac{G}{E}} = 1{,}029\ \mathrm{m}\cdot\sqrt{\frac{82{,}017}{210}} \approx 0{,}643\ \mathrm{m}</div>
+</details>
+<h2 id="kurzuebersicht-der-wichtigsten">Kurzübersicht der wichtigsten Formeln</h2>
+<p>Die vollständige Formelsammlung der Vorlesung liegt als FormulaCollection.pdf vor. Diese Kurzfassung deckt ab, was in den Aufgaben oben vorkommt.</p>
+<p>Kinematik (Skript 1.1, 3.1):</p>
+<div class="m">\boldsymbol a = \left(\ddot r - r\dot\theta^2\right)\boldsymbol e_r + \left(r\ddot\theta + 2\dot r\dot\theta\right)\boldsymbol e_\theta,\qquad \boldsymbol a = \dot v\,\boldsymbol e_t + \frac{v^2}{\rho}\,\boldsymbol e_n</div>
+<div class="m">\boldsymbol v_Q = \boldsymbol v_P + \boldsymbol\omega\times\boldsymbol r_{PQ},\qquad \boldsymbol a_Q = \boldsymbol a_P + \dot{\boldsymbol\omega}\times\boldsymbol r_{PQ} + \boldsymbol\omega\times\left(\boldsymbol\omega\times\boldsymbol r_{PQ}\right)</div>
+<p>Bilanzen (Skript 1.2, 2, 3.2):</p>
+<div class="m">m\,\boldsymbol a_S = \boldsymbol F,\qquad \dot{\boldsymbol H}_S = \boldsymbol M_S,\qquad \dot{\boldsymbol H}_P = \boldsymbol M_P - \boldsymbol v_P\times m\boldsymbol v_S,\qquad T_2 - T_1 = W_{12}</div>
+<div class="m">m\,\dot{\boldsymbol v} = \boldsymbol F + \dot m\,\boldsymbol u_{\mathrm{rel}}\quad\text{(variable Masse, } \boldsymbol u_{\mathrm{rel}} \text{ = Austrittsgeschwindigkeit relativ zum Körper)}</div>
+<p>Stoss (Skript 1.2.4, 2.3, 3.3): Stosszahl e = (Trennungsgeschwindigkeit)/(Annäherungsgeschwindigkeit) in Stossnormalenrichtung. Energieverlust beim zentralen Stoss: ΔT = ½·m₁m₂/(m₁ + m₂)·(1 − e²)·v_rel².</p>
+<p>Trägheit (Skript 3.2.3):</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Körper</th>
+<th>Trägheitsmoment um den Schwerpunkt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>dünner Stab, Länge L, quer</td>
+<td>mL²/12</td>
+</tr>
+<tr>
+<td>Kreisscheibe, um Symmetrieachse</td>
+<td>mR²/2</td>
+</tr>
+<tr>
+<td>dünne Scheibe, um Durchmesser</td>
+<td>mR²/4</td>
+</tr>
+<tr>
+<td>dünner Ring, um Symmetrieachse</td>
+<td>mR²</td>
+</tr>
+<tr>
+<td>Vollkugel</td>
+<td>2mR²/5</td>
+</tr>
+<tr>
+<td>Quader a × b, um Achse senkrecht</td>
+<td>m(a² + b²)/12</td>
+</tr>
+</tbody>
+</table></div>
+<p>Steiner: I_P = I_S + m d² (Achsen parallel, Abstand d).</p>
+<p>Bewegte Systeme und Kreisel (Skript 3.4–3.5):</p>
+<div class="m">\boldsymbol a = \boldsymbol a_{\mathrm{rel}} + \boldsymbol a_O + \dot{\boldsymbol\Omega}\times\boldsymbol r + \boldsymbol\Omega\times\left(\boldsymbol\Omega\times\boldsymbol r\right) + 2\,\boldsymbol\Omega\times\boldsymbol v_{\mathrm{rel}}</div>
+<div class="m">\dot{\boldsymbol H} = \left.\frac{\mathrm d\boldsymbol H}{\mathrm dt}\right|_{\mathrm{rel}} + \boldsymbol\Omega\times\boldsymbol H,\qquad I_1\dot\omega_1 - (I_2 - I_3)\,\omega_2\omega_3 = M_1\ \text{(zyklisch)}</div>
+<p>Lagrange und Schwingungen (Skript 4):</p>
+<div class="m">\frac{\mathrm d}{\mathrm dt}\frac{\partial\mathcal L}{\partial\dot q_i} - \frac{\partial\mathcal L}{\partial q_i} = Q_i^{\mathrm{nc}},\qquad \ddot x + 2\delta\dot x + \omega_0^2 x = \hat f\cos\Omega t</div>
+<div class="m">D = \frac{\delta}{\omega_0},\quad \eta = \frac{\Omega}{\omega_0},\quad V = \frac{1}{\sqrt{(1-\eta^2)^2 + 4D^2\eta^2}},\quad \tan\psi = \frac{2D\eta}{1-\eta^2},\quad \det\left(\boldsymbol K - \omega^2\boldsymbol M\right) = 0</div>
+<p>Ersatzfedern (Skript 5.1): Stab EA/L, Kragbalken mit Endlast 3EI/L³, Reihenschaltung 1/k = Σ 1/kᵢ, Parallelschaltung k = Σ kᵢ.</p>
+<p>Ersatzfedern ergänzt aus dem Moodle-Quiz 14 (Teil Q):</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Bauteil oder Kopplung</th>
+<th>Steifigkeit in der eigenen Koordinate</th>
+<th>Hinweis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stab, axial</td>
+<td>k = EA/L</td>
+<td>ΔL = FL/(EA)</td>
+</tr>
+<tr>
+<td>Kragbalken, Querkraft am freien Ende</td>
+<td>k = 3EI/L³</td>
+<td>w = FL³/(3EI), Gelenk am Ende überträgt kein Moment</td>
+</tr>
+<tr>
+<td>Torsionswelle</td>
+<td>k = GJ/L</td>
+<td>Δθ = ML/(GJ), Moment pro Winkel</td>
+</tr>
+<tr>
+<td>Übersetzung u = n·x (Hebel, Seil, Zahnrad)</td>
+<td>k_x = n²·k_u, I_x = n²·I_u</td>
+<td>Hebel: n = a/ℓ, lose Rolle: n = 2, Zahnrad: n = R₁/R₂</td>
+</tr>
+<tr>
+<td>Freies, masseloses Wellenende</td>
+<td>keine Wirkung</td>
+<td>überträgt kein Moment, Feder bleibt ungespannt</td>
+</tr>
+</tbody>
+</table></div>
+<p>Schwingungen in Stäben (Skript 5.3): Ansatz u(x, t) = û(x)·q(t) mit û(x) = B₁ cos(ωx/c) + B₂ sin(ωx/c) und q(t) = A₁ cos ωt + A₂ sin ωt.</p>
+<div class="m">c_{\mathrm{L\ddot angs}} = \sqrt{\frac{E}{\rho}},\qquad c_{\mathrm{Torsion}} = \sqrt{\frac{G}{\rho}}\ \ (\text{Kreisquerschnitt},\ J = I_p)</div>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Lagerung</th>
+<th>Randbedingungen</th>
+<th>Eigenformen û_n</th>
+<th>Eigenkreisfrequenzen ω_n</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>frei–frei</td>
+<td>N = EA û′ = 0 an beiden Enden</td>
+<td>cos(nπx/L), n = 0, 1, 2, …</td>
+<td>nπc/L (mit ω₀ = 0)</td>
+</tr>
+<tr>
+<td>fest–fest</td>
+<td>û = 0 an beiden Enden</td>
+<td>sin(nπx/L), n = 1, 2, …</td>
+<td>nπc/L</td>
+</tr>
+<tr>
+<td>fest–frei</td>
+<td>û(0) = 0, û′(L) = 0</td>
+<td>sin((2n − 1)πx/(2L))</td>
+<td>(2n − 1)πc/(2L)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Torsion analog: freies Ende T = GJ θ′ = 0, festes Ende θ = 0.</p>
+<h2 id="quellen">Quellen</h2>
+<p>Alle Unterlagen aus dem Kursordner „Mechnik 3“: DynamicsSyllabus.pdf (Version 2. September 2026), Dynamics_Notes_2026.pdf (Abschnittsnummern wie im Syllabus), Foliensätze Lecture1 bis Lecture25, Exercises Woche 1–13, FormulaCollection.pdf sowie die Altklausuren HS 2023, FS 2024, HS 2024, FS 2025, HS 2025 und FS 2026 (jeweils mit Lösung). Die Aufgaben oben sind eigene Varianten der dort vorkommenden Aufgabentypen. Ergebnisse, die direkt aus einer Altklausur stammen (H2), sind mit deren Musterlösung abgeglichen.</p></main>
+<footer>Stand 17.12.2026 · Quellen: Syllabus, Dynamics Notes 2026, Vorlesungsfolien, Exercises, Altklausuren HS 2023 – FS 2026</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script>{
+const go=()=>{for(const e of document.querySelectorAll('.m')){try{katex.render(e.textContent,e,{displayMode:true,throwOnError:false})}catch(x){}}};
+if(window.katex)go();else addEventListener('load',go);
+const b=document.getElementById('tog');let open=false;
+b.addEventListener('click',()=>{open=!open;document.querySelectorAll('details').forEach(d=>d.open=open);b.textContent=open?'Alle Lösungen schliessen':'Alle Lösungen öffnen'});
+}</script>
+</body></html>
